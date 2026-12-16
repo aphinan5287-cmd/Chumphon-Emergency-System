@@ -1,0 +1,10 @@
+{
+  "name": "Chumphon SMART AED",
+  "description": "ระบบบริหารจัดการและติดตามความพร้อมใช้งานเครื่องกระตุกหัวใจไฟฟ้าอัตโนมัติ (AED) 8 อำเภอ จังหวัดชุมพร",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
